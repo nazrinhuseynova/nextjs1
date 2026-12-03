@@ -8,7 +8,6 @@ import { Menu, Search, ShoppingBag, User, X } from "lucide-react";
 const links = [
   { href: "/", label: "Home" },
   { href: "/products", label: "Products" },
-  { href: "/tasks", label: "Tasks" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];

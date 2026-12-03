@@ -43,10 +43,10 @@ export default function HomePage() {
                   Explore Products <ArrowRight size={16} />
                 </Link>
                 <Link
-                  href="/tasks"
+                  href="/about"
                   className="rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-slate-900 hover:bg-slate-100"
                 >
-                  View Tasks
+                  Learn More
                 </Link>
               </div>
             </div>
